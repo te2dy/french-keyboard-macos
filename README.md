@@ -1,4 +1,4 @@
-# Français de France — disposition de clavier pour macOS
+# Clavier français pour macOS — « Français de France »
 
 Une disposition AZERTY pour Mac, dérivée de la disposition **Français** d'Apple, pensée pour écrire un français correct sur le plan typographique sans effort : apostrophe courbe, euro, guillemets français, espaces insécables et exposants (1ᵉʳ, Mᵐᵉ, XIXᵉ) sont accessibles directement au clavier.
 
@@ -13,6 +13,23 @@ Tout le reste ne bouge pas : les lettres, les chiffres et la plupart des combina
 - **Tirets** : demi-cadratin `–` avec ⌥ -, cadratin `—` avec ⇧⌥ -.
 - **Exposants** : touche morte sur Option + touche `^` (à droite du P) pour écrire 1ᵉʳ, 2ᵈ, Mᵐᵉ, Mˡˡᵉ, nᵒ, XIXᵉ, m², etc.
 - **Majuscules accentuées** : en Verr. Maj, les touches é, è, ç, à et ù donnent É, È, Ç, À et Ù.
+
+## Liste des raccourcis
+
+| Raccourci | Caractère correspondant | Signification |
+|---|---|---|
+| ' | ’ | apostrophe courbe |
+| ⌥ + ' | ' | apostrophe droite |
+| ⌥ + barre d’espace | (invisible) | espace fine insécable |
+| ⌥ + " | « | guillemet français ouvrant |
+| ⌥ + ⇧ + " | » | guillemet français fermant |
+| ⌥ + è | ‹ | guillemet français simple ouvrant |
+| ⌥ + ⇧ + è | › | guillemet français simple fermant |
+| ⌥ + x | × | croix de multiplication |
+| ⌥ + ⇧ + x | 𝕏 | majuscule mathématique ajourée X |
+| ⌥ + ⇧ + n | ≈ | valeur approchée |
+| $ | € | euro |
+| ⌥ + $ | $ | dollar |
 
 ## Différences avec la disposition « Français » d'Apple
 
@@ -34,7 +51,7 @@ Tout le reste ne bouge pas : les lettres, les chiffres et la plupart des combina
 
 Avec Verr. Maj activé, ces combinaisons donnent le même résultat, avec les lettres accentuées en capitales (par exemple Verr. Maj + ⌥ O donne `Œ`).
 
-Les combinaisons avec ⌘ ne changent pas, pour que les raccourcis clavier fonctionnent comme d'habitude.
+Les combinaisons ⌘⌥ (sans Maj ni Verr. Maj) restent celles d'Apple. Avec ⌘ seul, les touches 4 et $ donnent `’` et `€` au lieu de `'` et `$`.
 
 ## Touches mortes
 
