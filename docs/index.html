@@ -1,0 +1,1431 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Français de France · Clavier typographique pour Mac</title>
+<meta name="description" content="Une disposition de clavier AZERTY libre pour macOS : apostrophe courbe, euro, guillemets français, espaces fines insécables et exposants, directement sous vos doigts.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f1e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11162a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c2340'/%3E%3Ctext x='32' y='60' font-size='64' text-anchor='middle' fill='%23ff8170' font-family='Georgia,serif'%3E%E2%80%99%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Français de France · Clavier typographique pour Mac">
+<meta property="og:description" content="Le clavier qui écrit le français comme on l’imprime : apostrophe courbe, euro, guillemets français, espaces fines et exposants.">
+<meta property="og:url" content="https://te2dy.github.io/french-keyboard-macos/">
+<meta property="og:image" content="https://te2dy.github.io/french-keyboard-macos/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap">
+<style>
+:root {
+  --papier: #f6f1e6;
+  --papier-2: #efe8d9;
+  --carte: #fffcf6;
+  --encre: #1c2340;
+  --encre-2: #4f5572;
+  --encre-3: #80849a;
+  --filet: rgba(28, 35, 64, .14);
+  --filet-fort: rgba(28, 35, 64, .32);
+  --rouge: #b0281d;
+  --rouge-doux: rgba(176, 40, 29, .09);
+  --bleu: #2a4799;
+  --bleu-doux: rgba(42, 71, 153, .10);
+  --cadre: #e3dccd;
+  --cadre-bord: rgba(28, 35, 64, .10);
+  --touche: #fffdf8;
+  --touche-levre: #cfc6b3;
+  --touche-enfonce: #f0e9dc;
+  --seyes: rgba(64, 104, 196, .30);
+  --seyes-fin: rgba(64, 104, 196, .12);
+  --marge: rgba(205, 60, 60, .55);
+  --ombre: 28 35 64;
+  --serif: "EB Garamond", Garamond, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Noto Sans", "DejaVu Sans", Arial, sans-serif, "Apple Symbols", "Segoe UI Symbol", "Noto Sans Math", "Noto Sans Symbols 2";
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --papier: #11162a;
+    --papier-2: #161c33;
+    --carte: #1b223d;
+    --encre: #ece6d8;
+    --encre-2: #b6b8c7;
+    --encre-3: #858aa1;
+    --filet: rgba(236, 230, 216, .13);
+    --filet-fort: rgba(236, 230, 216, .30);
+    --rouge: #ff8170;
+    --rouge-doux: rgba(255, 129, 112, .13);
+    --bleu: #9fb5ff;
+    --bleu-doux: rgba(159, 181, 255, .13);
+    --cadre: #0b0f1e;
+    --cadre-bord: rgba(236, 230, 216, .08);
+    --touche: #272f4d;
+    --touche-levre: #090c18;
+    --touche-enfonce: #20273f;
+    --seyes: rgba(140, 170, 255, .22);
+    --seyes-fin: rgba(140, 170, 255, .08);
+    --marge: rgba(255, 120, 110, .45);
+    --ombre: 0 0 0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --papier: #11162a;
+  --papier-2: #161c33;
+  --carte: #1b223d;
+  --encre: #ece6d8;
+  --encre-2: #b6b8c7;
+  --encre-3: #858aa1;
+  --filet: rgba(236, 230, 216, .13);
+  --filet-fort: rgba(236, 230, 216, .30);
+  --rouge: #ff8170;
+  --rouge-doux: rgba(255, 129, 112, .13);
+  --bleu: #9fb5ff;
+  --bleu-doux: rgba(159, 181, 255, .13);
+  --cadre: #0b0f1e;
+  --cadre-bord: rgba(236, 230, 216, .08);
+  --touche: #272f4d;
+  --touche-levre: #090c18;
+  --touche-enfonce: #20273f;
+  --seyes: rgba(140, 170, 255, .22);
+  --seyes-fin: rgba(140, 170, 255, .08);
+  --marge: rgba(255, 120, 110, .45);
+  --ombre: 0 0 0;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background-color: var(--papier);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .11 0 0 0 0 .14 0 0 0 0 .25 0 0 0 .045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  color: var(--encre);
+  font-family: var(--serif);
+  font-size: clamp(1.12rem, 1.03rem + .3vw, 1.28rem);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+::selection { background: var(--rouge); color: var(--papier); }
+a { color: inherit; text-decoration-color: var(--filet-fort); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: var(--rouge); color: var(--rouge); }
+:focus-visible { outline: 2px solid var(--bleu); outline-offset: 3px; border-radius: 4px; }
+p { text-wrap: pretty; hyphens: auto; }
+h1, h2, h3 { text-wrap: balance; }
+code { font-family: var(--mono); font-size: .78em; background: var(--papier-2); border: 1px solid var(--filet); border-radius: 5px; padding: .08em .4em; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+kbd {
+  font-family: var(--sans);
+  font-size: .74em;
+  font-weight: 500;
+  display: inline-block;
+  min-width: 1.8em;
+  padding: .14em .45em;
+  margin: 0 .04em;
+  text-align: center;
+  line-height: 1.35;
+  vertical-align: .1em;
+  white-space: nowrap;
+  color: var(--encre);
+  background: var(--carte);
+  border: 1px solid var(--filet-fort);
+  border-radius: .38em;
+  box-shadow: 0 .14em 0 var(--filet-fort);
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.page { width: min(100% - 2rem, 74rem); margin-inline: auto; }
+.etroit { width: min(100% - 2rem, 50rem); margin-inline: auto; }
+
+/* ---------- Bandeau ---------- */
+.bandeau {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--papier) 84%, transparent);
+  -webkit-backdrop-filter: blur(12px) saturate(1.2);
+  backdrop-filter: blur(12px) saturate(1.2);
+  border-bottom: 1px solid var(--filet);
+}
+.bandeau .page { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 3.6rem; }
+.marque { display: inline-flex; align-items: baseline; gap: .5rem; font-size: 1.2rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.marque:hover { color: inherit; }
+.marque-signe {
+  display: inline-grid; place-items: center;
+  width: 1.65rem; height: 1.65rem; border-radius: .45rem;
+  background: var(--encre); color: var(--papier);
+  font-size: 1.75rem; line-height: 1; padding-top: .42rem;
+  align-self: center; overflow: hidden;
+}
+.sommaire { display: flex; align-items: center; gap: clamp(.9rem, 2vw, 1.6rem); }
+.sommaire ul { display: flex; gap: clamp(.9rem, 2vw, 1.6rem); list-style: none; margin: 0; padding: 0; }
+.sommaire a { text-decoration: none; font-size: .98rem; color: var(--encre-2); }
+.sommaire a:hover { color: var(--rouge); }
+.theme {
+  display: inline-grid; place-items: center;
+  width: 2.3rem; height: 2.3rem; border-radius: 50%;
+  border: 1px solid var(--filet); background: var(--carte); color: var(--encre);
+  cursor: pointer;
+}
+.theme:hover { border-color: var(--filet-fort); }
+.theme svg { width: 1.05rem; height: 1.05rem; }
+.theme .soleil { display: none; }
+:root[data-theme="dark"] .theme .lune { display: none; }
+:root[data-theme="dark"] .theme .soleil { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme .lune { display: none; }
+  :root:not([data-theme="light"]) .theme .soleil { display: block; }
+}
+@media (max-width: 52rem) { .sommaire ul { display: none; } }
+
+/* ---------- Ouverture ---------- */
+.ouverture { text-align: center; padding: clamp(3.5rem, 9vw, 7rem) 0 clamp(3rem, 7vw, 5rem); }
+.surtitre {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--rouge);
+}
+h1 {
+  font-size: clamp(3.3rem, 1.4rem + 8.4vw, 8rem);
+  font-weight: 500;
+  line-height: .92;
+  letter-spacing: -.015em;
+  margin: .28em 0 .22em;
+}
+h1 em { font-style: italic; font-weight: 400; color: var(--rouge); }
+.devise { font-style: italic; font-size: clamp(1.35rem, 1rem + 1.3vw, 1.9rem); color: var(--encre-2); margin: 0 0 1.1rem; }
+.chapeau { max-width: 37em; margin: 0 auto 2.2rem; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; }
+.bouton {
+  display: inline-flex; align-items: center; gap: .6em;
+  padding: .78em 1.45em;
+  border-radius: 999px;
+  font-family: var(--serif); font-size: 1.08rem; font-weight: 600;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+.bouton svg { width: 1.05em; height: 1.05em; flex: none; }
+.bouton.principal { background: var(--encre); color: var(--papier); box-shadow: 0 14px 28px -16px rgb(var(--ombre) / .7); }
+.bouton.principal:hover { color: var(--papier); transform: translateY(-1px); box-shadow: 0 18px 32px -16px rgb(var(--ombre) / .8); }
+.bouton.second { background: var(--carte); color: var(--encre); border: 1px solid var(--filet-fort); }
+.bouton.second:hover { color: var(--encre); border-color: var(--encre); }
+.mentions { margin: 1.3rem 0 0; font-size: .95rem; font-style: italic; color: var(--encre-3); }
+
+/* Épreuve */
+.epreuve {
+  position: relative;
+  max-width: 62rem;
+  margin: clamp(3rem, 7vw, 4.5rem) auto 0;
+  padding: clamp(1.4rem, 3.5vw, 2.4rem) clamp(1.2rem, 5vw, 4rem) clamp(1.6rem, 4vw, 2.8rem);
+  background: var(--carte);
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px var(--filet), 0 40px 70px -45px rgb(var(--ombre) / .55);
+}
+@media (min-width: 34rem) { .epreuve { max-width: min(62rem, 100% - 2.5rem); } }
+.coupe { position: absolute; width: 0; height: 0; }
+.coupe::before, .coupe::after { content: ""; position: absolute; background: var(--encre-3); }
+.coupe::before { width: clamp(9px, 2vw, 18px); height: 1px; }
+.coupe::after { width: 1px; height: clamp(9px, 2vw, 18px); }
+.coupe.hg { top: 0; left: 0; } .coupe.hg::before { right: 6px; } .coupe.hg::after { bottom: 6px; }
+.coupe.hd { top: 0; right: 0; } .coupe.hd::before { left: 6px; } .coupe.hd::after { bottom: 6px; }
+.coupe.bg { bottom: 0; left: 0; } .coupe.bg::before { right: 6px; } .coupe.bg::after { top: 6px; }
+.coupe.bd { bottom: 0; right: 0; } .coupe.bd::before { left: 6px; } .coupe.bd::after { top: 6px; }
+.epreuve-tete {
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  font-family: var(--sans); font-size: .68rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--encre-3);
+  padding-bottom: .8rem; margin-bottom: clamp(1.3rem, 3vw, 2rem);
+  border-bottom: 1px solid var(--filet);
+}
+.specimen {
+  margin: 0;
+  font-size: clamp(1.7rem, .9rem + 3.7vw, 3.5rem);
+  line-height: 1.22;
+  font-weight: 400;
+  text-wrap: balance;
+}
+.signe { color: var(--rouge); position: relative; border-radius: .12em; cursor: help; transition: background-color .2s; }
+.signe:hover, .signe:focus-visible, .signe.actif { background: var(--rouge-doux); outline: none; }
+.signe.esp::before { content: ""; position: absolute; inset: -.2em -.16em; }
+.signe.esp::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: .16em; height: .075em; min-width: 3px;
+  background: var(--rouge); border-radius: 1px; opacity: .8;
+}
+@media (max-width: 34rem) { .epreuve-tete span + span { display: none; } }
+.epreuve-legende { margin: clamp(1.2rem, 3vw, 1.8rem) 0 0; font-size: 1rem; font-style: italic; color: var(--encre-2); }
+.bulle {
+  position: fixed; z-index: 100; left: 0; top: 0;
+  pointer-events: none;
+  max-width: min(22rem, calc(100vw - 1.5rem));
+  padding: .5em .8em;
+  border-radius: .5rem;
+  background: var(--encre); color: var(--papier);
+  font-family: var(--sans); font-size: .82rem; line-height: 1.35; text-align: center;
+  box-shadow: 0 12px 28px -12px rgb(var(--ombre) / .6);
+  opacity: 0; transform: translateY(4px);
+  transition: opacity .15s ease, transform .15s ease;
+}
+.bulle.visible { opacity: 1; transform: none; }
+.bulle strong { font-weight: 600; }
+.bulle kbd { font-size: .92em; color: var(--encre); vertical-align: 0; box-shadow: none; border-color: transparent; }
+
+/* ---------- Avant-propos ---------- */
+.avant-propos { padding: clamp(1rem, 4vw, 2.5rem) 0 clamp(4rem, 9vw, 7rem); }
+.avant-propos p { font-size: 1.22em; line-height: 1.6; margin: 0 0 1em; }
+.avant-propos p:first-child::first-letter {
+  float: left;
+  font-size: 4.3em; line-height: .8; font-weight: 500;
+  padding: .07em .09em 0 0;
+  color: var(--rouge);
+}
+.fleuron { display: block; text-align: center; color: var(--rouge); font-size: 2.1rem; line-height: 1; margin: 2.2rem 0 0; }
+
+/* ---------- Sections ---------- */
+.section { padding: clamp(4rem, 9vw, 7rem) 0; scroll-margin-top: 3.6rem; }
+.section.teinte { background: var(--papier-2); border-block: 1px solid var(--filet); }
+.section-tete { text-align: center; margin-bottom: clamp(2.2rem, 5vw, 3.6rem); }
+h2 { font-size: clamp(2.2rem, 1.2rem + 3.4vw, 3.6rem); line-height: 1.04; font-weight: 500; letter-spacing: -.01em; margin: .45em 0 .35em; }
+h2 em { font-style: italic; font-weight: 400; color: var(--rouge); }
+.section-chapeau { max-width: 38em; margin: 0 auto; color: var(--encre-2); }
+
+/* Atouts */
+.atouts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 1px;
+  background: var(--filet);
+  border: 1px solid var(--filet);
+}
+.atout { background: var(--papier); padding: 1.9rem 1.7rem 2.1rem; transition: background-color .25s; }
+.atout:hover { background: var(--carte); }
+.atout-glyphe { display: flex; align-items: flex-end; height: 4.4rem; font-size: 3.8rem; line-height: 1; color: var(--rouge); }
+.atout-glyphe .esp-vue { display: inline-block; width: .17em; height: .09em; background: var(--rouge); margin: 0 .04em .2em; border-radius: 1px; }
+.atout-glyphe .noir { color: var(--encre); }
+.atout h3 { font-size: 1.4rem; font-weight: 600; line-height: 1.2; margin: 1rem 0 .45rem; }
+.atout .touches { margin: 0 0 .75rem; font-size: 1rem; color: var(--encre-2); }
+.ponct { word-spacing: .3em; color: var(--encre); }
+.atout p:last-child { margin: 0; font-size: 1.03rem; line-height: 1.5; color: var(--encre-2); }
+
+/* ---------- Atelier : clavier interactif ---------- */
+.commandes { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .7rem; margin-bottom: 1.2rem; }
+.niveaux {
+  display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 2px;
+  padding: 4px; border-radius: 1.3rem;
+  background: var(--carte); border: 1px solid var(--filet);
+}
+.niveaux button, .bascule {
+  font-family: var(--sans); font-size: .84rem; font-weight: 500;
+  padding: .55em 1.05em; border-radius: 999px;
+  border: 0; background: transparent; color: var(--encre-2);
+  cursor: pointer; white-space: nowrap;
+  transition: background-color .2s, color .2s;
+}
+.niveaux button:hover, .bascule:hover { color: var(--encre); }
+.niveaux button[aria-pressed="true"], .bascule[aria-pressed="true"] { background: var(--encre); color: var(--papier); }
+.bascule { border: 1px solid var(--filet); background: var(--carte); padding: .72em 1.15em; }
+.statut { text-align: center; min-height: 1.6em; margin: 0 0 1rem; font-style: italic; color: var(--encre-2); }
+.statut.mort { color: var(--rouge); }
+
+.clavier-defile { margin-inline: -1rem; padding: .4rem 1rem 1.6rem; }
+@media (max-width: 44rem) {
+  .clavier-defile { overflow-x: auto; padding-bottom: 2.6rem; scrollbar-width: thin; }
+  .clavier { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 0 0 1px var(--cadre-bord), 0 16px 26px -18px rgb(var(--ombre) / .45); }
+  .niveaux { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .niveaux button { white-space: normal; }
+}
+.clavier-zone { container-type: inline-size; max-width: 66rem; margin-inline: auto; }
+@media (max-width: 44rem) { .clavier-zone { width: 40rem; } }
+.glisser { display: none; text-align: center; font-size: .9rem; font-style: italic; color: var(--encre-3); margin: -.6rem 0 .4rem; }
+@media (max-width: 44rem) { .glisser { display: block; } }
+
+.clavier {
+  --u: calc(96cqi / 14.5);
+  --g: .52cqi;
+  display: grid;
+  grid-template-columns: repeat(58, minmax(0, 1fr));
+  grid-template-rows: repeat(5, calc(var(--u) - var(--g)));
+  row-gap: var(--g);
+  padding: 2cqi;
+  border-radius: 2.4cqi;
+  background: var(--cadre);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 0 0 1px var(--cadre-bord), 0 40px 70px -40px rgb(var(--ombre) / .5);
+  -webkit-user-select: none; user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.touche {
+  position: relative;
+  display: grid; place-items: center;
+  margin: 0 calc(var(--g) / 2);
+  padding: 0;
+  border: 0;
+  border-radius: .95cqi;
+  background: var(--touche);
+  color: var(--encre);
+  font-family: var(--sans);
+  font-size: calc(var(--u) * .4);
+  line-height: 1;
+  box-shadow: 0 .2cqi 0 var(--touche-levre), 0 .35cqi .7cqi -.2cqi rgb(var(--ombre) / .25);
+  transition: transform .08s ease, box-shadow .08s ease, background-color .15s ease;
+}
+button.touche { cursor: pointer; }
+button.touche:hover { background: var(--carte); }
+.touche.enfonce { transform: translateY(.2cqi); box-shadow: 0 0 0 var(--touche-levre), 0 .1cqi .2cqi rgb(var(--ombre) / .2); background: var(--touche-enfonce); }
+.touche .g { position: relative; z-index: 1; transition: opacity .15s; }
+.touche .g.texte { font-size: calc(var(--u) * .15); letter-spacing: .02em; color: var(--encre-2); text-align: center; line-height: 1.15; padding: 0 .4em; }
+.touche.modifiee .g { color: var(--rouge); font-weight: 600; }
+.touche.modifiee::after {
+  content: ""; position: absolute; top: .75cqi; right: .75cqi;
+  width: .6cqi; height: .6cqi; border-radius: 50%; background: var(--rouge);
+}
+.touche.morte::before {
+  content: ""; position: absolute; inset: .5cqi;
+  border: .14cqi dashed var(--encre-3); border-radius: .6cqi;
+}
+.clavier.attente button.touche:not(.compose):not(.mod) .g { opacity: .22; }
+.touche.compose { background: var(--carte); box-shadow: 0 0 0 .18cqi var(--rouge), 0 .2cqi 0 var(--touche-levre); }
+.touche.compose .g { color: var(--rouge); }
+.touche.mod, .touche.deco { font-size: calc(var(--u) * .15); color: var(--encre-2); }
+.touche.mod .sym, .touche.deco .sym { position: absolute; top: 1cqi; right: 1.1cqi; font-size: calc(var(--u) * .24); }
+.touche.mod .mot, .touche.deco .mot { position: absolute; bottom: 1cqi; left: 1.1cqi; }
+.touche.droite .sym { right: auto; left: 1.1cqi; }
+.touche.droite .mot { left: auto; right: 1.1cqi; }
+.touche.centre .sym { position: static; font-size: calc(var(--u) * .26); }
+.touche.mod.actif { background: var(--encre); color: var(--papier); box-shadow: 0 .2cqi 0 var(--touche-levre); }
+.touche.mod.actif .sym, .touche.mod.actif .mot { color: var(--papier); }
+.touche.mod .voyant { position: absolute; top: 1.1cqi; left: 1.1cqi; width: .7cqi; height: .7cqi; border-radius: 50%; background: var(--filet-fort); }
+.touche.mod.actif .voyant { background: #5ee07a; box-shadow: 0 0 .8cqi #5ee07a; }
+.entree-haut { border-bottom-right-radius: 0; }
+.touche.entree-haut .sym { left: auto; right: 1.1cqi; }
+.entree-bas {
+  z-index: 1;
+  margin-top: calc(-1 * var(--g) - 1.4cqi);
+  border-top-left-radius: 0; border-top-right-radius: 0;
+  box-shadow: 0 .2cqi 0 var(--touche-levre);
+}
+.fleches {
+  display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr;
+  gap: calc(var(--g) * .7) var(--g);
+  margin: 0 calc(var(--g) / 2);
+}
+.fleches .touche { margin: 0; font-size: calc(var(--u) * .2); border-radius: .7cqi; }
+.fleches .gauche-f { grid-column: 1; grid-row: 2; }
+.fleches .haut-f { grid-column: 2; grid-row: 1; }
+.fleches .bas-f { grid-column: 2; grid-row: 2; }
+.fleches .droite-f { grid-column: 3; grid-row: 2; }
+
+.legende { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.6rem; margin: 0 0 clamp(2.5rem, 6vw, 3.5rem); font-size: .98rem; color: var(--encre-2); list-style: none; padding: 0; }
+.legende li { display: inline-flex; align-items: center; gap: .55em; }
+.pastille { width: .6em; height: .6em; border-radius: 50%; background: var(--rouge); flex: none; }
+.pointille { width: 1.05em; height: 1.05em; border: 1.5px dashed var(--encre-3); border-radius: .25em; flex: none; }
+
+.etabli { display: grid; grid-template-columns: minmax(0, 21rem) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2rem); align-items: start; }
+@media (max-width: 52rem) { .etabli { grid-template-columns: minmax(0, 1fr); } }
+.fiche, .essai {
+  background: var(--carte);
+  border: 1px solid var(--filet);
+  border-radius: 1rem;
+  box-shadow: 0 30px 60px -50px rgb(var(--ombre) / .6);
+}
+.fiche { padding: 1.4rem; }
+.fiche-surtitre, .essai-surtitre {
+  font-family: var(--sans); font-size: .66rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--encre-3);
+  margin: 0 0 .9rem;
+}
+.fiche-glyphe {
+  position: relative;
+  display: grid; place-items: center;
+  height: 9.5rem;
+  border-radius: .6rem;
+  background:
+    linear-gradient(var(--filet), var(--filet)) 0 63% / 100% 1px no-repeat,
+    linear-gradient(var(--rouge-doux), var(--rouge-doux)) 0 40% / 100% 1px no-repeat,
+    var(--papier);
+  border: 1px solid var(--filet);
+  font-size: 5.6rem; line-height: 1;
+  overflow: hidden;
+}
+.fiche-glyphe.texte { font-size: 3rem; }
+.fiche-glyphe .espace-vue { display: inline-block; white-space: pre; height: .9em; background: var(--rouge-doux); outline: 1.5px dashed var(--rouge); outline-offset: -1px; vertical-align: -.1em; }
+.fiche-glyphe .espace-vue + .etiquette { display: block; }
+.fiche-nom { font-size: 1.35rem; font-style: italic; line-height: 1.25; margin: 1rem 0 .2rem; }
+.fiche-code { font-family: var(--sans); font-size: .8rem; color: var(--encre-3); margin: 0; }
+.fiche-note { font-size: 1rem; color: var(--rouge); margin: .55rem 0 0; min-height: 1.5em; }
+.fiche-note.neutre { color: var(--encre-2); }
+.fiche-niveaux { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .4rem; margin: 1.1rem 0 0; }
+.fiche-niveaux div { border: 1px solid var(--filet); border-radius: .55rem; padding: .45rem .2rem .5rem; text-align: center; position: relative; }
+.fiche-niveaux div.courant { border-color: var(--encre); box-shadow: inset 0 0 0 1px var(--encre); }
+.fiche-niveaux div.diff::after { content: ""; position: absolute; top: .4rem; right: .4rem; width: .38rem; height: .38rem; border-radius: 50%; background: var(--rouge); }
+.fiche-niveaux dt { font-family: var(--sans); font-size: .68rem; color: var(--encre-3); }
+.fiche-niveaux dd { margin: .15rem 0 0; font-size: 1.45rem; line-height: 1.2; min-height: 1.2em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fiche-niveaux dd.petit { font-family: var(--sans); font-size: .62rem; line-height: 2.8; color: var(--encre-2); }
+
+.essai { padding: 1.4rem; display: flex; flex-direction: column; }
+.essai h3 { font-size: 1.55rem; font-weight: 500; line-height: 1.15; margin: 0 0 .4rem; }
+.essai > p:not(.essai-surtitre) { margin: 0 0 1rem; color: var(--encre-2); font-size: 1.04rem; }
+.feuille {
+  --l: 2.4rem;
+  position: relative;
+  min-height: calc(var(--l) * 5 + 1rem);
+  padding: .55rem 1.2rem .45rem 3.6rem;
+  border-radius: .6rem;
+  border: 1px solid var(--filet);
+  background-color: var(--carte);
+  background-image:
+    linear-gradient(90deg, transparent 2.7rem, var(--marge) 2.7rem, var(--marge) calc(2.7rem + 1.5px), transparent calc(2.7rem + 1.5px)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--l) - 1px), var(--seyes) calc(var(--l) - 1px), var(--seyes) var(--l)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--l) / 4 - 1px), var(--seyes-fin) calc(var(--l) / 4 - 1px), var(--seyes-fin) calc(var(--l) / 4));
+  background-position: 0 0, 0 .38rem, 0 .38rem;
+  font-size: 1.45rem;
+  line-height: var(--l);
+  overflow-wrap: anywhere;
+  cursor: text;
+  outline: none;
+  transition: box-shadow .2s, border-color .2s;
+}
+.feuille:focus { border-color: var(--bleu); box-shadow: 0 0 0 3px var(--bleu-doux); }
+#feuille-texte { white-space: pre-wrap; }
+.feuille .invite { position: absolute; inset: .55rem 1.2rem auto 3.6rem; color: var(--encre-3); font-style: italic; pointer-events: none; white-space: normal; }
+.feuille:not(.vide) .invite, .feuille:focus .invite { display: none; }
+.feuille .curseur { display: inline-block; width: 2px; height: 1.05em; margin-right: -2px; background: var(--rouge); vertical-align: -.18em; animation: clignote 1.05s steps(1) infinite; }
+.feuille:not(:focus) .curseur { visibility: hidden; }
+@keyframes clignote { 50% { opacity: 0; } }
+.feuille .suspens { color: var(--rouge); background: var(--rouge-doux); border-bottom: 2px solid var(--rouge); }
+.feuille.reveler .v { border-radius: 2px; }
+.feuille.reveler .v-fine { background: var(--rouge-doux); box-shadow: inset 0 -3px 0 var(--rouge); }
+.feuille.reveler .v-ins { background: var(--bleu-doux); box-shadow: inset 0 -3px 0 var(--bleu); }
+.feuille.reveler .v-esp { box-shadow: inset 0 -1px 0 var(--encre-3); }
+.outils { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .9rem; }
+.outil {
+  font-family: var(--sans); font-size: .82rem; font-weight: 500;
+  padding: .5em 1em; border-radius: 999px;
+  border: 1px solid var(--filet-fort); background: var(--carte); color: var(--encre);
+  cursor: pointer; transition: background-color .2s, color .2s;
+}
+.outil:hover { border-color: var(--encre); }
+.outil[aria-pressed="true"] { background: var(--encre); color: var(--papier); border-color: var(--encre); }
+.outils .cle { margin-left: auto; font-family: var(--sans); font-size: .76rem; color: var(--encre-3); display: inline-flex; gap: .9rem; flex-wrap: wrap; }
+.outils .cle[hidden] { display: none; }
+.outils .cle span::before { content: ""; display: inline-block; width: .9em; height: .3em; margin-right: .4em; vertical-align: .1em; border-radius: 1px; }
+.outils .cle .c-fine::before { background: var(--rouge); }
+.outils .cle .c-ins::before { background: var(--bleu); }
+.note-essai { margin: .9rem 0 0; font-size: .95rem; font-style: italic; color: var(--encre-3); }
+
+/* ---------- Exposants ---------- */
+.deux-colonnes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+@media (max-width: 56rem) { .deux-colonnes { grid-template-columns: minmax(0, 1fr); } }
+.geste { font-size: 1.22em; line-height: 1.55; margin-top: 0; }
+.avis {
+  margin: 1.6rem 0; padding: 1rem 1.2rem;
+  border-left: 3px solid var(--rouge);
+  background: var(--rouge-doux);
+  border-radius: 0 .5rem .5rem 0;
+  font-size: 1.02rem;
+}
+.precisions { color: var(--encre-2); font-size: 1.04rem; }
+.recettes { list-style: none; margin: 0; padding: 0; background: var(--carte); border: 1px solid var(--filet); border-radius: 1rem; overflow: hidden; }
+.recettes li { display: grid; grid-template-columns: 5.8rem minmax(0, 1fr); align-items: center; gap: 1rem; padding: 1rem 1.4rem; border-top: 1px solid var(--filet); }
+.recettes li:first-child { border-top: 0; }
+.recettes .resultat { font-size: 2.3rem; line-height: 1; color: var(--rouge); }
+.recettes .sequence { font-size: 1.05rem; color: var(--encre-2); line-height: 2; }
+.recettes .puis { font-style: italic; color: var(--encre-3); margin: 0 .15em; }
+.recettes kbd { font-size: .8em; }
+
+/* ---------- Différences ---------- */
+.tableau-defile { overflow-x: auto; }
+.tableau { width: 100%; border-collapse: collapse; font-size: 1.06rem; }
+.tableau th {
+  font-family: var(--sans); font-size: .66rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--encre-3); text-align: left; padding: 0 .8rem .8rem; border-bottom: 1px solid var(--encre);
+}
+.tableau td { padding: .75rem .8rem; border-bottom: 1px solid var(--filet); vertical-align: middle; }
+.tableau tr:hover td { background: var(--rouge-doux); }
+.tableau .gl { font-size: 1.7rem; line-height: 1; }
+.tableau .pareil { color: var(--encre-2); }
+.tableau .apple { color: var(--encre-3); }
+.tableau .nous { color: var(--rouge); }
+.tableau .mot { font-size: 1rem; font-style: italic; }
+.tableau td:first-child { white-space: nowrap; }
+.renvois { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem 2.5rem; margin-top: 2rem; color: var(--encre-2); font-size: 1.04rem; }
+.renvois p { margin: 0; padding-left: 1.6rem; position: relative; }
+.renvois p::before { content: "❧"; position: absolute; left: 0; color: var(--rouge); }
+
+/* ---------- Installation ---------- */
+.etapes { list-style: none; counter-reset: etape; margin: 0; padding: 0; }
+.etapes > li { counter-increment: etape; display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); gap: 1rem; padding: 1.3rem 0; border-top: 1px solid var(--filet); }
+.etapes > li:last-child { border-bottom: 1px solid var(--filet); }
+.etapes > li::before { content: counter(etape); font-size: 2.7rem; line-height: .9; color: var(--rouge); font-weight: 500; }
+.etapes p { margin: 0; }
+.etapes ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+.etapes li li { margin: .3rem 0; }
+.etapes li li::marker { content: "– "; color: var(--encre-3); }
+.plis { margin-top: 2rem; display: grid; gap: .8rem; }
+.pli { border: 1px solid var(--filet); border-radius: .8rem; background: var(--carte); }
+.pli summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-size: 1.2rem; font-weight: 500; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.pli summary::-webkit-details-marker { display: none; }
+.pli summary::after { content: "+"; font-family: var(--sans); font-weight: 300; font-size: 1.5rem; line-height: 1; color: var(--rouge); transition: transform .2s; }
+.pli[open] summary::after { transform: rotate(45deg); }
+.pli > div { padding: 0 1.2rem 1.1rem; color: var(--encre-2); }
+.pli > div p { margin: 0 0 .7rem; }
+.pli > div p:last-child { margin-bottom: 0; }
+.encadres { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin-top: 2.5rem; }
+.encadre { padding: 1.4rem 1.5rem; border-radius: 1rem; background: var(--papier-2); border: 1px solid var(--filet); }
+.encadre h3 { font-size: 1.3rem; font-weight: 600; margin: 0 0 .4rem; }
+.encadre p { margin: 0; color: var(--encre-2); font-size: 1.04rem; }
+
+/* ---------- Historique ---------- */
+.frise { list-style: none; margin: 0; padding: 0; position: relative; }
+.frise::before { content: ""; position: absolute; top: .6rem; bottom: .6rem; left: 5.1rem; width: 1px; background: var(--filet-fort); }
+.frise > li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: 1.9rem; padding: .7rem 0; position: relative; }
+.frise > li::after { content: ""; position: absolute; left: calc(5.1rem - 4px); top: 1.35rem; width: 9px; height: 9px; border-radius: 50%; background: var(--papier); border: 1.5px solid var(--encre-3); }
+.frise > li:first-child::after { background: var(--rouge); border-color: var(--rouge); box-shadow: 0 0 0 4px var(--rouge-doux); }
+.frise .version { font-size: 1.75rem; line-height: 1.2; text-align: right; color: var(--encre-3); }
+.frise > li:first-child .version { color: var(--rouge); font-weight: 500; }
+.frise .quoi { padding-top: .35rem; }
+.frise .quoi p { margin: 0; }
+.isole { display: inline-block; padding: 0 .2em; }
+.frise .quoi ul { margin: .35rem 0 0; padding-left: 1.1rem; color: var(--encre-2); }
+.frise .quoi li { margin: .2rem 0; }
+.frise .quoi li::marker { content: "– "; color: var(--encre-3); }
+
+/* ---------- Pied ---------- */
+.pied { padding: 3.5rem 0 4rem; border-top: 1px solid var(--filet); text-align: center; color: var(--encre-2); font-size: 1rem; }
+.pied .fleuron { margin: 0 0 1rem; }
+.pied p { margin: .35rem auto; max-width: 40em; }
+.pied .colophon { font-style: italic; color: var(--encre-3); margin-top: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body id="haut">
+
+<header class="bandeau">
+  <nav class="page" aria-label="Navigation principale">
+    <a class="marque" href="#haut"><span class="marque-signe" aria-hidden="true">’</span>Français de France</a>
+    <div class="sommaire">
+      <ul>
+        <li><a href="#atouts">Atouts</a></li>
+        <li><a href="#clavier">Clavier</a></li>
+        <li><a href="#exposants">Exposants</a></li>
+        <li><a href="#differences">Différences</a></li>
+        <li><a href="#installation">Installation</a></li>
+        <li><a href="#historique">Historique</a></li>
+      </ul>
+      <button class="theme" type="button" id="theme" aria-label="Basculer entre thème clair et thème sombre">
+        <svg class="lune" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.6 6.6 0 0 0 10.7 10.7Z"/></svg>
+        <svg class="soleil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="ouverture">
+    <div class="page">
+      <span class="surtitre">Disposition de clavier libre pour macOS</span>
+      <h1>Français <em>de France</em></h1>
+      <p class="devise">Le clavier qui écrit le français comme on l’imprime.</p>
+      <p class="chapeau">Une disposition AZERTY dérivée de celle d’Apple, qui place sous vos doigts l’apostrophe courbe, l’euro, les guillemets français, les espaces fines et les exposants — sans rien déranger du reste.</p>
+      <div class="actions">
+        <a class="bouton principal" href="https://github.com/te2dy/french-keyboard-macos/archive/refs/heads/main.zip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
+          Télécharger la version 1.7
+        </a>
+        <a class="bouton second" href="https://github.com/te2dy/french-keyboard-macos">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          Voir le dépôt sur GitHub
+        </a>
+      </div>
+      <p class="mentions">Gratuite et libre, sous licence GNU GPL v3 · Pour claviers Apple AZERTY</p>
+
+      <figure class="epreuve" aria-labelledby="specimen-legende">
+        <span class="coupe hg" aria-hidden="true"></span><span class="coupe hd" aria-hidden="true"></span><span class="coupe bg" aria-hidden="true"></span><span class="coupe bd" aria-hidden="true"></span>
+        <div class="epreuve-tete" aria-hidden="true"><span>Épreuve</span><span>Composé au clavier, sans retouche</span></div>
+        <p class="specimen"><span class="signe" tabindex="0" data-nom="Guillemet ouvrant" data-touches="⌥+&quot; 3">«</span><span class="signe esp" tabindex="0" data-nom="Espace fine insécable" data-touches="⌥+espace">&#8239;</span>L<span class="signe" tabindex="0" data-nom="Apostrophe courbe" data-touches="' 4">’</span>édition du 1<span class="signe" tabindex="0" data-nom="Exposants" data-touches="⌥+^ puis e, ⌥+^ puis r">ᵉʳ</span> janvier coûte 12<span class="signe esp" tabindex="0" data-nom="Espace insécable" data-touches="⇧+⌥+espace">&nbsp;</span><span class="signe" tabindex="0" data-nom="Euro" data-touches="$ *">€</span> <span class="signe" tabindex="0" data-nom="Tiret demi-cadratin" data-touches="⌥+- _">–</span> une affaire<span class="signe esp" tabindex="0" data-nom="Espace fine insécable" data-touches="⌥+espace">&#8239;</span>!<span class="signe esp" tabindex="0" data-nom="Espace fine insécable" data-touches="⌥+espace">&#8239;</span><span class="signe" tabindex="0" data-nom="Guillemet fermant" data-touches="⇧+⌥+&quot; 3">»</span></p>
+        <figcaption class="epreuve-legende" id="specimen-legende">Chaque signe en rouge s’obtient d’une seule combinaison de touches. Survolez-le, ou touchez-le, pour la découvrir.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="avant-propos" aria-label="Avant-propos">
+    <div class="etroit">
+      <p>Le clavier français d’Apple permet d’écrire notre langue, mais il en néglige les usages typographiques. L’apostrophe y est droite ; l’euro se cache derrière la touche Option ; quant à l’espace fine insécable, qui précède pourtant le point-virgule, le point d’exclamation et le point d’interrogation, aucune touche ne la donne directement.</p>
+      <p>« Français de France » corrige ces menus défauts sans rien bouleverser : les lettres, les chiffres et la plupart des combinaisons demeurent exactement à leur place. Vos doigts n’ont rien à réapprendre ; vos textes, eux, gagnent l’élégance d’une page composée.</p>
+      <span class="fleuron" aria-hidden="true">❦</span>
+    </div>
+  </section>
+
+  <section class="section teinte" id="atouts">
+    <div class="page">
+      <header class="section-tete">
+        <span class="surtitre">I · Les atouts</span>
+        <h2>Ce qui change <em>sous vos doigts</em></h2>
+        <p class="section-chapeau">Huit raccourcis, faciles à retenir, pour écrire un français irréprochable sans jamais ouvrir la palette de caractères.</p>
+      </header>
+      <div class="atouts">
+        <article class="atout">
+          <div class="atout-glyphe" aria-hidden="true"><span class="noir">l</span>’<span class="noir">été</span></div>
+          <h3>L’apostrophe courbe</h3>
+          <p class="touches">Touche <kbd>' 4</kbd>, seule</p>
+          <p>L’apostrophe typographique s’obtient sans détour. La droite, réservée au code, reste à portée sur <kbd>⌥</kbd> <kbd>' 4</kbd>.</p>
+        </article>
+        <article class="atout">
+          <div class="atout-glyphe" aria-hidden="true">€</div>
+          <h3>L’euro</h3>
+          <p class="touches">Touche <kbd>$ *</kbd>, seule</p>
+          <p>Le symbole de notre monnaie prend la place du dollar, lequel passe sur <kbd>⌥</kbd> <kbd>$ *</kbd>.</p>
+        </article>
+        <article class="atout">
+          <div class="atout-glyphe" aria-hidden="true">« »</div>
+          <h3>Les guillemets</h3>
+          <p class="touches"><kbd>⌥</kbd> <kbd>" 3</kbd> et <kbd>⇧</kbd> <kbd>⌥</kbd> <kbd>" 3</kbd></p>
+          <p>Les guillemets français s’ouvrent et se ferment d’un geste ; les chevrons simples ‹ › logent sur la touche 7, les guillemets anglais “ ” sur la touche W.</p>
+        </article>
+        <article class="atout">
+          <div class="atout-glyphe" aria-hidden="true"><span class="noir">oui</span><span class="esp-vue"></span>!</div>
+          <h3>Les espaces fines</h3>
+          <p class="touches"><kbd>⌥</kbd> <kbd>espace</kbd></p>
+          <p>L’espace fine insécable, à placer avant les signes <span class="ponct">; : ! ?</span> et à l’intérieur des guillemets. L’espace insécable ordinaire reste sur <kbd>⇧</kbd> <kbd>⌥</kbd> <kbd>espace</kbd>.</p>
+        </article>
+        <article class="atout">
+          <div class="atout-glyphe" aria-hidden="true">– —</div>
+          <h3>Les tirets</h3>
+          <p class="touches"><kbd>⌥</kbd> <kbd>- _</kbd> et <kbd>⇧</kbd> <kbd>⌥</kbd> <kbd>- _</kbd></p>
+          <p>Le demi-cadratin pour les incises et les intervalles (1914–1918), le cadratin pour les dialogues.</p>
+        </article>
+        <article class="atout">
+          <div class="atout-glyphe" aria-hidden="true"><span class="noir">1</span>ᵉʳ</div>
+          <h3>Les exposants</h3>
+          <p class="touches"><kbd>⌥</kbd> <kbd>^ ¨</kbd>, puis la lettre</p>
+          <p>Une touche morte compose 1ᵉʳ, 2ᵈ, Mᵐᵉ, XIXᵉ, nᵒ ou m² : de vrais caractères, qui s’affichent partout.</p>
+        </article>
+        <article class="atout">
+          <div class="atout-glyphe" aria-hidden="true">É</div>
+          <h3>Les capitales accentuées</h3>
+          <p class="touches"><kbd>⇪</kbd> puis <kbd>é 2</kbd></p>
+          <p>En verrouillage des majuscules, é, è, ç, à et ù deviennent É, È, Ç, À et Ù : l’accent ne se perd plus en route.</p>
+        </article>
+        <article class="atout">
+          <div class="atout-glyphe" aria-hidden="true">× ≈</div>
+          <h3>Quelques signes savants</h3>
+          <p class="touches"><kbd>⌥</kbd> <kbd>X</kbd> et <kbd>⇧</kbd> <kbd>⌥</kbd> <kbd>N</kbd></p>
+          <p>La croix de multiplication et le signe de valeur approchée, pour les recettes comme pour les devis.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="clavier">
+    <div class="page">
+      <header class="section-tete">
+        <span class="surtitre">II · Le clavier</span>
+        <h2>Touche à touche, <em>niveau par niveau</em></h2>
+        <p class="section-chapeau">Maintenez <kbd>⇧</kbd> ou <kbd>⌥</kbd> sur votre propre clavier, ou choisissez un niveau ci-dessous, pour parcourir la disposition entière. Survolez une touche : sa fiche s’affiche plus bas.</p>
+      </header>
+
+      <div class="commandes">
+        <div class="niveaux" role="group" aria-label="Niveau affiché">
+          <button type="button" data-niveau="0" aria-pressed="true">Sans modificateur</button>
+          <button type="button" data-niveau="1" aria-pressed="false">⇧ Maj</button>
+          <button type="button" data-niveau="2" aria-pressed="false">⌥ Option</button>
+          <button type="button" data-niveau="3" aria-pressed="false">⇧ ⌥ Maj + Option</button>
+        </div>
+        <button type="button" class="bascule" id="verr" aria-pressed="false">⇪ Verr. Maj</button>
+      </div>
+      <p class="statut" id="statut" aria-live="polite"></p>
+
+      <div class="clavier-defile">
+        <div class="clavier-zone">
+          <div class="clavier" id="touches" role="group" aria-label="Clavier Français de France"></div>
+        </div>
+      </div>
+      <p class="glisser" aria-hidden="true">Faites glisser le clavier pour le parcourir</p>
+
+      <ul class="legende">
+        <li><span class="pastille" aria-hidden="true"></span>Diffère de la disposition « Français » d’Apple</li>
+        <li><span class="pointille" aria-hidden="true"></span>Touche morte : elle modifie le caractère suivant</li>
+      </ul>
+
+      <div class="etabli">
+        <aside class="fiche" aria-label="Fiche de la touche">
+          <p class="fiche-surtitre" id="fiche-touche">Fiche de la touche</p>
+          <div class="fiche-glyphe" id="fiche-glyphe"></div>
+          <p class="fiche-nom" id="fiche-nom"></p>
+          <p class="fiche-code" id="fiche-code"></p>
+          <p class="fiche-note" id="fiche-note"></p>
+          <dl class="fiche-niveaux" id="fiche-niveaux"></dl>
+        </aside>
+
+        <div class="essai">
+          <p class="essai-surtitre">Feuille d’essai</p>
+          <h3>Essayez-la sans l’installer</h3>
+          <p>Cliquez sur la feuille, puis tapez : votre clavier obéit aussitôt à la disposition « Français de France ». Vous pouvez aussi cliquer sur les touches ci-dessus.</p>
+          <div class="feuille vide" id="feuille" tabindex="0" role="textbox" aria-multiline="true" aria-readonly="true" aria-label="Feuille d’essai : cliquez puis tapez">
+            <span class="invite">Essayez par exemple ⌥ ^ puis e, ou ⌥ espace avant un point d’exclamation…</span><span id="feuille-texte"></span>
+          </div>
+          <div class="outils">
+            <button type="button" class="outil" id="copier">Copier le texte</button>
+            <button type="button" class="outil" id="effacer">Effacer</button>
+            <button type="button" class="outil" id="reveler" aria-pressed="false">Révéler les espaces</button>
+            <span class="cle" id="cle" hidden><span class="c-fine">fine insécable</span><span class="c-ins">insécable</span></span>
+          </div>
+          <p class="note-essai">La correspondance se fait par emplacement : sur un clavier QWERTY, la touche Q donne un a.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section teinte" id="exposants">
+    <div class="page">
+      <header class="section-tete">
+        <span class="surtitre">III · Les exposants</span>
+        <h2>L’art <em>de l’exposant</em></h2>
+      </header>
+      <div class="deux-colonnes">
+        <div>
+          <p class="geste">Appuyez sur <kbd>⌥</kbd> et sur la touche <kbd>^ ¨</kbd> située à droite du P, <strong>relâchez</strong>, puis tapez le caractère à mettre en exposant. Recommencez avant chaque caractère.</p>
+          <p class="avis">Il s’agit bien de la touche Option <kbd>⌥</kbd>, et non de la touche Contrôle <kbd>⌃</kbd>.</p>
+          <div class="precisions">
+            <p>Sont disponibles toutes les lettres sauf le <em>q</em>, qui n’existe pas en exposant dans Unicode, les chiffres de 0 à 9 et les signes + - = ( ). Une capitale donne le même exposant que la minuscule : XIXᵉ se tape donc d’un trait, en verrouillage des majuscules.</p>
+            <p>Ces exposants sont de véritables caractères Unicode, et non une mise en forme : ils s’affichent partout — courriel, messagerie, web —, même si leur hauteur peut légèrement varier d’une police à l’autre.</p>
+          </div>
+        </div>
+        <ol class="recettes" aria-label="Exemples d’exposants">
+          <li><span class="resultat">1ᵉʳ</span><span class="sequence"><kbd>1</kbd><span class="puis">,</span> <kbd>⌥</kbd> <kbd>^</kbd> <span class="puis">puis</span> <kbd>e</kbd><span class="puis">,</span> <kbd>⌥</kbd> <kbd>^</kbd> <span class="puis">puis</span> <kbd>r</kbd></span></li>
+          <li><span class="resultat">2ᵈ</span><span class="sequence"><kbd>2</kbd><span class="puis">,</span> <kbd>⌥</kbd> <kbd>^</kbd> <span class="puis">puis</span> <kbd>d</kbd></span></li>
+          <li><span class="resultat">Mᵐᵉ</span><span class="sequence"><kbd>M</kbd><span class="puis">,</span> <kbd>⌥</kbd> <kbd>^</kbd> <span class="puis">puis</span> <kbd>m</kbd><span class="puis">,</span> <kbd>⌥</kbd> <kbd>^</kbd> <span class="puis">puis</span> <kbd>e</kbd></span></li>
+          <li><span class="resultat">XIXᵉ</span><span class="sequence"><kbd>XIX</kbd><span class="puis">,</span> <kbd>⌥</kbd> <kbd>^</kbd> <span class="puis">puis</span> <kbd>e</kbd></span></li>
+          <li><span class="resultat">nᵒ</span><span class="sequence"><kbd>n</kbd><span class="puis">,</span> <kbd>⌥</kbd> <kbd>^</kbd> <span class="puis">puis</span> <kbd>o</kbd></span></li>
+          <li><span class="resultat">m²</span><span class="sequence"><kbd>m</kbd><span class="puis">,</span> <kbd>⌥</kbd> <kbd>^</kbd> <span class="puis">puis</span> <kbd>⇧</kbd> <kbd>2</kbd></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="differences">
+    <div class="etroit">
+      <header class="section-tete">
+        <span class="surtitre">IV · Les différences</span>
+        <h2>Ce qui diffère <em>d’Apple</em></h2>
+        <p class="section-chapeau">Seules quelques combinaisons changent ; tout le reste demeure identique à la disposition « Français » livrée avec macOS.</p>
+      </header>
+      <div class="tableau-defile">
+        <table class="tableau">
+          <thead><tr><th scope="col">Touche</th><th scope="col">Combinaison</th><th scope="col">Apple</th><th scope="col">Français de France</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>' 4</kbd></td><td>seule</td><td class="apple gl">'</td><td class="nous gl">’</td></tr>
+            <tr><td><kbd>$ *</kbd></td><td>seule</td><td class="apple gl">$</td><td class="nous gl">€</td></tr>
+            <tr><td><kbd>$ *</kbd></td><td><kbd>⌥</kbd></td><td class="apple gl">€</td><td class="nous gl">$</td></tr>
+            <tr><td><kbd>" 3</kbd></td><td><kbd>⌥</kbd> / <kbd>⇧⌥</kbd></td><td class="apple gl">“ ”</td><td class="nous gl">« »</td></tr>
+            <tr><td><kbd>è 7</kbd></td><td><kbd>⌥</kbd> / <kbd>⇧⌥</kbd></td><td class="apple gl">« »</td><td class="nous gl">‹ ›</td></tr>
+            <tr><td><kbd>W</kbd></td><td><kbd>⌥</kbd> / <kbd>⇧⌥</kbd></td><td class="apple gl">‹ ›</td><td class="nous gl">“ ”</td></tr>
+            <tr><td><kbd>' 4</kbd></td><td><kbd>⌥</kbd> / <kbd>⇧⌥</kbd></td><td class="apple gl">‘ ’</td><td class="nous gl">' ‘</td></tr>
+            <tr><td><kbd>- _</kbd></td><td><kbd>⌥</kbd> / <kbd>⇧⌥</kbd></td><td class="apple gl">— –</td><td class="nous gl">– —</td></tr>
+            <tr><td><kbd>X</kbd></td><td><kbd>⌥</kbd> / <kbd>⇧⌥</kbd></td><td class="apple gl">≈ ⁄</td><td class="nous gl">× 𝕏</td></tr>
+            <tr><td><kbd>N</kbd></td><td><kbd>⇧⌥</kbd></td><td class="apple gl">ı</td><td class="nous gl">≈</td></tr>
+            <tr><td><kbd>^ ¨</kbd></td><td><kbd>⌥</kbd></td><td class="apple gl">ô</td><td class="nous mot">touche morte « exposant »</td></tr>
+            <tr><td><kbd>espace</kbd></td><td><kbd>⌥</kbd></td><td class="apple mot">espace insécable</td><td class="nous mot">espace fine insécable</td></tr>
+            <tr><td><kbd>espace</kbd></td><td><kbd>⇧⌥</kbd></td><td class="apple mot">espace insécable</td><td class="pareil mot">espace insécable (inchangée)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="renvois">
+        <p>Avec le verrouillage des majuscules, ces combinaisons donnent le même résultat, les lettres accentuées passant en capitales : <kbd>⇪</kbd> <kbd>⌥</kbd> <kbd>O</kbd> donne Œ.</p>
+        <p>Les combinaisons <kbd>⌘</kbd> <kbd>⌥</kbd> restent celles d’Apple. Avec <kbd>⌘</kbd> seul, les touches 4 et $ donnent ’ et € au lieu de ' et $.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section teinte" id="installation">
+    <div class="etroit">
+      <header class="section-tete">
+        <span class="surtitre">V · L’installation</span>
+        <h2>Installer <em>en cinq étapes</em></h2>
+        <p class="section-chapeau">Quelques minutes suffisent, sans droits d’administration si vous l’installez pour votre seul compte.</p>
+      </header>
+      <ol class="etapes">
+        <li><div><p><a href="https://github.com/te2dy/french-keyboard-macos/archive/refs/heads/main.zip">Téléchargez l’archive</a> du dépôt, ouvrez-la et récupérez le dossier <code>Français de France.bundle</code>.</p></div></li>
+        <li><div><p>Copiez-le dans le dossier <code>Keyboard Layouts</code> de votre bibliothèque :</p>
+          <ul>
+            <li>pour votre compte seulement : <code>~/Library/Keyboard Layouts/</code> (dans le Finder, menu <b>Aller</b> → <b>Aller au dossier…</b>) ;</li>
+            <li>pour tous les comptes du Mac : <code>/Library/Keyboard Layouts/</code>.</li>
+          </ul></div></li>
+        <li><div><p>Fermez votre session, puis rouvrez-la.</p></div></li>
+        <li><div><p>Ouvrez <b>Réglages Système</b> → <b>Clavier</b> → <b>Méthodes de saisie</b> → <b>Modifier…</b>, cliquez sur <b>+</b>, choisissez <b>Français</b>, puis <b>Français de France</b>.</p></div></li>
+        <li><div><p>Sélectionnez la disposition dans le menu des méthodes de saisie, dans la barre des menus. C’est prêt.</p></div></li>
+      </ol>
+
+      <div class="plis">
+        <details class="pli">
+          <summary>Mettre à jour</summary>
+          <div>
+            <p>Remplacez l’ancien <code>Français de France.bundle</code> par le nouveau, puis fermez votre session et rouvrez-la.</p>
+            <p>Depuis la version 1.7, l’identifiant de la disposition a changé : après la mise à jour, ajoutez de nouveau « Français de France » dans les méthodes de saisie, et retirez l’ancienne entrée si elle apparaît encore.</p>
+          </div>
+        </details>
+        <details class="pli">
+          <summary>Désinstaller</summary>
+          <div>
+            <p>Retirez la disposition des méthodes de saisie, supprimez <code>Français de France.bundle</code> du dossier <code>Keyboard Layouts</code>, puis fermez votre session et rouvrez-la.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="encadres">
+        <div class="encadre">
+          <h3>Compatibilité</h3>
+          <p>Conçue pour les claviers Apple AZERTY au format ISO, avec la touche <kbd>@ #</kbd> en haut à gauche et la touche <kbd>&lt; &gt;</kbd> à côté de la touche Maj de gauche. Sur un autre clavier physique, certaines touches peuvent se trouver ailleurs.</p>
+        </div>
+        <div class="encadre">
+          <h3>Modifier la disposition</h3>
+          <p>La disposition est un fichier <code>.keylayout</code> au format XML, que l’on peut ouvrir et retoucher avec <a href="https://software.sil.org/ukelele/">Ukelele</a>, l’éditeur de dispositions gratuit de SIL.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="historique">
+    <div class="etroit">
+      <header class="section-tete">
+        <span class="surtitre">VI · L’historique</span>
+        <h2>Les versions <em>successives</em></h2>
+      </header>
+      <ol class="frise" reversed>
+        <li><span class="version">1.7</span><div class="quoi">
+          <ul>
+            <li>Touche morte « exposant » sur <kbd>⌥</kbd> <kbd>^ ¨</kbd>.</li>
+            <li>Verr. Maj : ’ sur la touche 4 et € sur la touche $, comme sans Verr. Maj.</li>
+            <li>Verr. Maj + ⌥ : mêmes caractères qu’avec ⌥ seul, lettres accentuées en capitales.</li>
+            <li>Langue déclarée (français) et nouvel identifiant de disposition.</li>
+          </ul></div></li>
+        <li><span class="version">1.6</span><div class="quoi"><p>𝕏 sur <kbd>⇧</kbd> <kbd>⌥</kbd> <kbd>X</kbd>, à la place de <span class="isole">⁄</span>.</p></div></li>
+        <li><span class="version">1.5</span><div class="quoi"><p>Espace fine insécable avec Verr. Maj + <kbd>⌥</kbd> <kbd>espace</kbd>.</p></div></li>
+        <li><span class="version">1.4</span><div class="quoi"><p>Espace fine insécable avec <kbd>⌥</kbd> <kbd>espace</kbd>.</p></div></li>
+        <li><span class="version">1.3</span><div class="quoi"><p>Nouveau nom : « Français de France ».</p></div></li>
+        <li><span class="version">1.2</span><div class="quoi"><p>« Français typographique » : “ ” sur <kbd>⌥</kbd> <kbd>W</kbd>, × sur <kbd>⌥</kbd> <kbd>X</kbd>, ≈ sur <kbd>⇧</kbd> <kbd>⌥</kbd> <kbd>N</kbd>, tirets – et — intervertis.</p></div></li>
+        <li><span class="version">1.1</span><div class="quoi"><p><span class="isole">⁄</span> sur <kbd>⇧</kbd> <kbd>⌥</kbd> <kbd>X</kbd>.</p></div></li>
+        <li><span class="version">1.0</span><div class="quoi"><p>Première version, sous le nom « Français – traditionnel ».</p></div></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="page">
+    <span class="fleuron" aria-hidden="true">❦</span>
+    <p>« Français de France » est distribuée sous licence <a href="https://github.com/te2dy/french-keyboard-macos/blob/main/LICENSE">GNU GPL v3</a>. Le <a href="https://github.com/te2dy/french-keyboard-macos">code source</a> est ouvert à tous.</p>
+    <p class="colophon">Page composée en EB Garamond, héritière des caractères que Claude Garamont grava à Paris au XVIᵉ siècle.</p>
+  </div>
+</footer>
+
+<div class="bulle" id="bulle" role="tooltip" aria-hidden="true"></div>
+
+<script>
+(() => {
+  'use strict';
+
+  /* Données extraites de « Français de France.keylayout » (version 1.7).
+     Pour chaque touche (code de touche Mac), six niveaux :
+     0 seule · 1 Maj · 2 Verr. Maj · 3 Option · 4 Maj + Option · 5 Verr. Maj + Option.
+     Une entrée est soit un caractère, soit [caractère, {état mort: composition}],
+     soit {d: état} pour une touche morte. */
+  const DONNEES = {"keys":{"10":["@","#","@","•","Ÿ","•"],"18":["&",["1",{"6":"¹"}],"&","",{"d":5},""],"19":["é",["2",{"6":"²"}],"É","ë","„","Ë"],"20":["\"",["3",{"6":"³"}],"\"","«","»","«"],"21":["’",["4",{"6":"⁴"}],"’","'","‘","'"],"23":[["(",{"6":"⁽"}],["5",{"6":"⁵"}],["(",{"6":"⁽"}],"{","[","{"],"22":["§",["6",{"6":"⁶"}],"§","¶","å","¶"],"26":["è",["7",{"6":"⁷"}],"È","‹","›","‹"],"28":["!",["8",{"6":"⁸"}],"!","¡","Û","¡"],"25":["ç",["9",{"6":"⁹"}],"Ç","Ç","Á","Ç"],"29":["à",["0",{"6":"⁰"}],"À","ø","Ø","Ø"],"27":[[")",{"6":"⁾"}],"°",[")",{"6":"⁾"}],"}","]","}"],"24":[["-",{"6":"⁻"}],"_",["-",{"6":"⁻"}],"–","—","–"],"12":[["a",{"1":"â","2":"à","3":"ä","4":"ã","5":"á","6":"ᵃ"}],["A",{"1":"Â","2":"À","3":"Ä","4":"Ã","5":"Á","6":"ᵃ"}],["A",{"1":"Â","2":"À","3":"Ä","4":"Ã","5":"Á","6":"ᵃ"}],"æ","Æ","Æ"],"13":[["z",{"6":"ᶻ"}],["Z",{"6":"ᶻ"}],["Z",{"6":"ᶻ"}],"Â","Å","Â"],"14":[["e",{"1":"ê","2":"è","3":"ë","5":"é","6":"ᵉ"}],["E",{"1":"Ê","2":"È","3":"Ë","5":"É","6":"ᵉ"}],["E",{"1":"Ê","2":"È","3":"Ë","5":"É","6":"ᵉ"}],"ê","Ê","Ê"],"15":[["r",{"6":"ʳ"}],["R",{"6":"ʳ"}],["R",{"6":"ʳ"}],"®","‚","®"],"17":[["t",{"6":"ᵗ"}],["T",{"6":"ᵗ"}],["T",{"6":"ᵗ"}],"†","™","†"],"16":[["y",{"3":"ÿ","6":"ʸ"}],["Y",{"3":"Ÿ","6":"ʸ"}],["Y",{"3":"Ÿ","6":"ʸ"}],"Ú","Ÿ","Ú"],"32":[["u",{"1":"û","2":"ù","3":"ü","5":"ú","6":"ᵘ"}],["U",{"1":"Û","2":"Ù","3":"Ü","5":"Ú","6":"ᵘ"}],["U",{"1":"Û","2":"Ù","3":"Ü","5":"Ú","6":"ᵘ"}],"º","ª","º"],"34":[["i",{"1":"î","2":"ì","3":"ï","5":"í","6":"ⁱ"}],["I",{"1":"Î","2":"Ì","3":"Ï","5":"Í","6":"ⁱ"}],["I",{"1":"Î","2":"Ì","3":"Ï","5":"Í","6":"ⁱ"}],"î","ï","Î"],"31":[["o",{"1":"ô","2":"ò","3":"ö","4":"õ","5":"ó","6":"ᵒ"}],["O",{"1":"Ô","2":"Ò","3":"Ö","4":"Õ","5":"Ó","6":"ᵒ"}],["O",{"1":"Ô","2":"Ò","3":"Ö","4":"Õ","5":"Ó","6":"ᵒ"}],"œ","Œ","Œ"],"35":[["p",{"6":"ᵖ"}],["P",{"6":"ᵖ"}],["P",{"6":"ᵖ"}],"π","∏","π"],"33":[{"d":1},{"d":3},{"d":1},{"d":6},"Ô",{"d":6}],"30":["€","*","€","$","¥","$"],"0":["q","Q","Q","‡","Ω","‡"],"1":[["s",{"6":"ˢ"}],["S",{"6":"ˢ"}],["S",{"6":"ˢ"}],"Ò","∑","Ò"],"2":[["d",{"6":"ᵈ"}],["D",{"6":"ᵈ"}],["D",{"6":"ᵈ"}],"∂","∆","∂"],"3":[["f",{"6":"ᶠ"}],["F",{"6":"ᶠ"}],["F",{"6":"ᶠ"}],"ƒ","·","ƒ"],"5":[["g",{"6":"ᵍ"}],["G",{"6":"ᵍ"}],["G",{"6":"ᵍ"}],"ﬁ","ﬂ","ﬁ"],"4":[["h",{"6":"ʰ"}],["H",{"6":"ʰ"}],["H",{"6":"ʰ"}],"Ì","Î","Ì"],"38":[["j",{"6":"ʲ"}],["J",{"6":"ʲ"}],["J",{"6":"ʲ"}],"Ï","Í","Ï"],"40":[["k",{"6":"ᵏ"}],["K",{"6":"ᵏ"}],["K",{"6":"ᵏ"}],"È","Ë","È"],"37":[["l",{"6":"ˡ"}],["L",{"6":"ˡ"}],["L",{"6":"ˡ"}],"¬","|","¬"],"41":[["m",{"6":"ᵐ"}],["M",{"6":"ᵐ"}],["M",{"6":"ᵐ"}],"µ","Ó","µ"],"39":["ù","%","Ù","Ù","‰","Ù"],"42":[{"d":2},"£",{"d":2},"@","#","@"],"50":["<",">","<","≤","≥","≤"],"6":[["w",{"6":"ʷ"}],["W",{"6":"ʷ"}],["W",{"6":"ʷ"}],"“","”","“"],"7":[["x",{"6":"ˣ"}],["X",{"6":"ˣ"}],["X",{"6":"ˣ"}],"×","𝕏","×"],"8":[["c",{"6":"ᶜ"}],["C",{"6":"ᶜ"}],["C",{"6":"ᶜ"}],"©","¢","©"],"9":[["v",{"6":"ᵛ"}],["V",{"6":"ᵛ"}],["V",{"6":"ᵛ"}],"◊","√","◊"],"11":[["b",{"6":"ᵇ"}],["B",{"6":"ᵇ"}],["B",{"6":"ᵇ"}],"ß","∫","ß"],"45":[["n",{"4":"ñ","6":"ⁿ"}],["N",{"4":"Ñ","6":"ⁿ"}],["N",{"4":"Ñ","6":"ⁿ"}],{"d":4},"≈",{"d":4}],"46":[",","?",",","∞","¿","∞"],"43":[";",".",";","…","•","…"],"47":[":","/",":","÷","\\","÷"],"44":[["=",{"6":"⁼"}],["+",{"6":"⁺"}],["=",{"6":"⁼"}],"≠","±","≠"],"49":[[" ",{"1":"^","2":"`","3":"¨","4":"~","5":"´"}],[" ",{"1":"^","2":"`","3":"¨","4":"~","5":"´"}],[" ",{"1":"^","2":"`","3":"¨","4":"~","5":"´"}]," "," "," "]},"term":{"1":"^","2":"`","3":"¨","4":"~","5":"´"}};
+  const K = DONNEES.keys;
+  const TERM = DONNEES.term;
+  const FINE = ' ';
+
+  const MORTES = { 1: 'accent circonflexe', 2: 'accent grave', 3: 'tréma', 4: 'tilde', 5: 'accent aigu', 6: 'exposant' };
+  const EXEMPLES = { 1: [12, 14, 34, 31, 32], 2: [12, 14, 34, 31, 32], 3: [12, 14, 34, 31, 32, 16], 4: [12, 31, 45], 5: [12, 14, 34, 31, 32], 6: [14, 15, 41, 2, 31, 45] };
+
+  const LEGENDES = {
+    10: '@ #', 18: '& 1', 19: 'é 2', 20: '" 3', 21: "' 4", 23: '( 5', 22: '§ 6', 26: 'è 7', 28: '! 8', 25: 'ç 9', 29: 'à 0', 27: ') °', 24: '- _',
+    12: 'A', 13: 'Z', 14: 'E', 15: 'R', 17: 'T', 16: 'Y', 32: 'U', 34: 'I', 31: 'O', 35: 'P', 33: '^ ¨', 30: '$ *',
+    0: 'Q', 1: 'S', 2: 'D', 3: 'F', 5: 'G', 4: 'H', 38: 'J', 40: 'K', 37: 'L', 41: 'M', 39: 'ù %', 42: '` £',
+    50: '< >', 6: 'W', 7: 'X', 8: 'C', 9: 'V', 11: 'B', 45: 'N', 46: ', ?', 43: '; .', 47: ': /', 44: '= +', 49: 'espace'
+  };
+
+  /* Ce que donne la disposition « Français » d’Apple là où « Français de France » diffère. */
+  const APPLE = {
+    0: { 21: "'", 30: '$' },
+    1: {},
+    2: { 21: "'", 30: '$' },
+    3: { 20: '“', 26: '«', 6: '‹', 21: '‘', 24: '—', 7: '≈', 33: 'ô', 30: '€', 49: ' ' },
+    4: { 20: '”', 26: '»', 6: '›', 21: '’', 24: '–', 7: '⁄', 45: 'ı' }
+  };
+  const estModifiee = (code, n) => code in (APPLE[n === 5 ? 3 : n] || {});
+
+  const NOMS = {
+    ' ': 'espace', ' ': 'espace insécable', ' ': 'espace fine insécable',
+    '!': 'point d’exclamation', '"': 'guillemet droit', '#': 'croisillon', '$': 'dollar', '%': 'pour cent',
+    '&': 'esperluette', "'": 'apostrophe droite', '(': 'parenthèse ouvrante', ')': 'parenthèse fermante',
+    '*': 'astérisque', '+': 'plus', ',': 'virgule', '-': 'trait d’union', '.': 'point', '/': 'barre oblique',
+    ':': 'deux-points', ';': 'point-virgule', '<': 'inférieur à', '=': 'égal', '>': 'supérieur à',
+    '?': 'point d’interrogation', '@': 'arobase', '[': 'crochet ouvrant', '\\': 'barre oblique inversée',
+    ']': 'crochet fermant', '^': 'accent circonflexe', '_': 'tiret bas', '`': 'accent grave',
+    '{': 'accolade ouvrante', '|': 'barre verticale', '}': 'accolade fermante', '~': 'tilde',
+    '¡': 'point d’exclamation renversé', '¢': 'cent', '£': 'livre sterling', '¥': 'yen', '§': 'paragraphe',
+    '¨': 'tréma', '©': 'symbole du droit d’auteur', 'ª': 'indicateur ordinal féminin', '«': 'guillemet français ouvrant',
+    '¬': 'négation', '®': 'marque déposée', '°': 'degré', '±': 'plus ou moins', '´': 'accent aigu', 'µ': 'micro',
+    '¶': 'pied-de-mouche', '·': 'point médian', 'º': 'indicateur ordinal masculin', '»': 'guillemet français fermant',
+    '¿': 'point d’interrogation renversé', '×': 'croix de multiplication', '÷': 'signe de division',
+    'ß': 'eszett, ou s dur allemand', 'Æ': 'E dans l’A (capitale)', 'æ': 'e dans l’a', 'Œ': 'E dans l’O (capitale)',
+    'œ': 'e dans l’o', 'Ø': 'O barré (capitale)', 'ø': 'o barré', 'ƒ': 'f crosse, ou florin', 'Ω': 'oméga (capitale)',
+    'π': 'pi', '–': 'tiret demi-cadratin', '—': 'tiret cadratin', '‘': 'guillemet anglais simple ouvrant',
+    '’': 'apostrophe typographique', '‚': 'guillemet-virgule simple', '“': 'guillemet anglais ouvrant',
+    '”': 'guillemet anglais fermant', '„': 'guillemet-virgule double', '†': 'croix, ou obèle', '‡': 'double croix',
+    '•': 'puce', '…': 'points de suspension', '‰': 'pour mille', '‹': 'guillemet français simple ouvrant',
+    '›': 'guillemet français simple fermant', '€': 'euro', '™': 'marque commerciale', '∂': 'dérivée partielle',
+    '∆': 'delta, ou incrément', '∏': 'produit', '∑': 'somme', '√': 'racine carrée', '∞': 'infini', '∫': 'intégrale',
+    '≈': 'presque égal, ou valeur approchée', '≠': 'différent de', '≤': 'inférieur ou égal', '≥': 'supérieur ou égal',
+    '◊': 'losange', 'ﬁ': 'ligature fi', 'ﬂ': 'ligature fl', '𝕏': 'X majuscule ajouré', '': 'logo Apple',
+    '⁺': 'plus en exposant', '⁻': 'moins en exposant', '⁼': 'égal en exposant',
+    '⁽': 'parenthèse ouvrante en exposant', '⁾': 'parenthèse fermante en exposant',
+    'ı': 'i sans point', '⁄': 'barre de fraction'
+  };
+  const MARQUES = { '́': 'accent aigu', '̀': 'accent grave', '̂': 'accent circonflexe', '̈': 'tréma', '̃': 'tilde', '̧': 'cédille', '̊': 'rond en chef' };
+  const estExposant = cp => cp === 0xB2 || cp === 0xB3 || cp === 0xB9 || (cp >= 0x2B0 && cp <= 0x2FF) || (cp >= 0x1D2C && cp <= 0x1DBF) || (cp >= 0x2070 && cp <= 0x209F);
+
+  function nomCaractere(c) {
+    if (c == null) return '';
+    if (NOMS[c]) return NOMS[c];
+    const cp = c.codePointAt(0);
+    const k = c.normalize('NFKD');
+    if (k !== c && [...k].length === 1 && estExposant(cp)) return `${k} en exposant`;
+    const d = c.normalize('NFD');
+    if (d.length === 2 && MARQUES[d[1]]) {
+      const b = d[0];
+      return b !== b.toLowerCase() ? `${b} ${MARQUES[d[1]]} (capitale)` : `${b} ${MARQUES[d[1]]}`;
+    }
+    if (/^[a-z]$/.test(c)) return `lettre ${c}`;
+    if (/^[A-Z]$/.test(c)) return `lettre ${c} (capitale)`;
+    if (/^[0-9]$/.test(c)) return `chiffre ${c}`;
+    return 'caractère';
+  }
+  const pointDeCode = c => 'U+' + c.codePointAt(0).toString(16).toUpperCase().padStart(4, '0');
+
+  const sortie = e => typeof e === 'string' ? e : Array.isArray(e) ? e[0] : null;
+  const compose = (e, s) => Array.isArray(e) && e[1][s] !== undefined ? e[1][s] : null;
+  const mort = e => e && typeof e === 'object' && !Array.isArray(e) ? e.d : null;
+
+  const estApple = /Mac|iPhone|iPad|iPod/.test(navigator.platform || '') || /Mac OS X|iPhone|iPad/.test(navigator.userAgent);
+  const ESPACES = { ' ': 'espace', ' ': 'espace fine insécable', ' ': 'espace insécable' };
+
+  /* Ce qu’affiche une touche : { t: texte, petit: texte en petits caractères ? } */
+  function vue(e) {
+    const d = mort(e);
+    if (d !== null) return { t: d === 6 ? 'xⁿ' : TERM[d], petit: false, morte: true };
+    const c = sortie(e);
+    if (c in ESPACES) return { t: ESPACES[c], petit: true };
+    if (c === '' && !estApple) return { t: 'logo', petit: true };
+    return { t: c, petit: false };
+  }
+
+  /* ---------- État ---------- */
+  const etat = {
+    majUI: false, optUI: false, verrUI: false,
+    majP: false, optP: false, verrP: false,
+    mort: null, texte: '', fiche: 21
+  };
+  const maj = () => etat.majUI || etat.majP;
+  const opt = () => etat.optUI || etat.optP;
+  const verr = () => etat.verrUI || etat.verrP;
+  function niveau() {
+    if (opt()) return maj() ? 4 : verr() ? 5 : 3;
+    return maj() ? 1 : verr() ? 2 : 0;
+  }
+
+  /* ---------- Construction du clavier ---------- */
+  const RANGEES = [
+    [[10, 4], [18, 4], [19, 4], [20, 4], [21, 4], [23, 4], [22, 4], [26, 4], [28, 4], [25, 4], [29, 4], [27, 4], [24, 4], ['suppr', 6]],
+    [['tab', 6], [12, 4], [13, 4], [14, 4], [15, 4], [17, 4], [16, 4], [32, 4], [34, 4], [31, 4], [35, 4], [33, 4], [30, 4], ['entree-haut', 4]],
+    [['verr', 7], [0, 4], [1, 4], [2, 4], [3, 4], [5, 4], [4, 4], [38, 4], [40, 4], [37, 4], [41, 4], [39, 4], [42, 4], ['entree-bas', 3]],
+    [['maj-g', 5], [50, 4], [6, 4], [7, 4], [8, 4], [9, 4], [11, 4], [45, 4], [46, 4], [43, 4], [47, 4], [44, 4], ['maj-d', 9]],
+    [['fn', 4], ['ctrl', 4], ['opt-g', 4], ['cmd-g', 5], [49, 20], ['cmd-d', 5], ['opt-d', 4], ['fleches', 12]]
+  ];
+  const SPECIALES = {
+    'suppr': { sym: '⌫', mot: 'supprimer', role: 'suppr', cls: 'droite' },
+    'tab': { sym: '⇥', mot: 'tab' },
+    'entree-haut': { sym: '↩', mot: '', role: 'entree' },
+    'entree-bas': { role: 'entree', cache: true },
+    'verr': { sym: '⇪', mot: 'verr. maj', role: 'verr', voyant: true },
+    'maj-g': { sym: '⇧', mot: 'maj', role: 'maj' },
+    'maj-d': { sym: '⇧', mot: 'maj', role: 'maj', cls: 'droite' },
+    'fn': { sym: '', mot: 'fn' },
+    'ctrl': { sym: '⌃', mot: 'ctrl' },
+    'opt-g': { sym: '⌥', mot: 'option', role: 'opt' },
+    'cmd-g': { sym: '⌘', mot: 'cmd' },
+    'cmd-d': { sym: '⌘', mot: 'cmd', cls: 'droite' },
+    'opt-d': { sym: '⌥', mot: 'option', role: 'opt', cls: 'droite' }
+  };
+
+  const zone = document.getElementById('touches');
+  const boutons = new Map();
+  const mods = { maj: [], opt: [], verr: [] };
+
+  RANGEES.forEach((rangee, r) => {
+    rangee.forEach(([id, l]) => {
+      let el;
+      if (typeof id === 'number') {
+        el = document.createElement('button');
+        el.type = 'button';
+        el.className = 'touche';
+        el.dataset.code = id;
+        el.innerHTML = '<span class="g"></span>';
+        boutons.set(id, el);
+      } else if (id === 'fleches') {
+        el = document.createElement('div');
+        el.className = 'fleches';
+        el.setAttribute('aria-hidden', 'true');
+        el.innerHTML = '<span class="touche deco centre gauche-f"><span class="sym">◀︎</span></span><span class="touche deco centre haut-f"><span class="sym">▲︎</span></span><span class="touche deco centre bas-f"><span class="sym">▼︎</span></span><span class="touche deco centre droite-f"><span class="sym">▶︎</span></span>';
+      } else {
+        const s = SPECIALES[id];
+        const actif = !!s.role && !s.cache;
+        el = document.createElement(actif ? 'button' : 'div');
+        if (actif) el.type = 'button'; else el.setAttribute('aria-hidden', 'true');
+        el.className = `touche ${s.role ? 'mod' : 'deco'} ${s.cls || ''} ${id === 'entree-haut' || id === 'entree-bas' ? id : ''}`;
+        if (s.role) el.dataset.role = s.role;
+        if (!s.cache) el.innerHTML = `${s.voyant ? '<span class="voyant"></span>' : ''}<span class="sym" aria-hidden="true">${s.sym}</span><span class="mot">${s.mot}</span>`;
+        if (s.role && mods[s.role]) mods[s.role].push(el);
+        if (actif) {
+          const libelles = { suppr: 'Effacer le dernier caractère', entree: 'Aller à la ligne', verr: 'Verrouillage des majuscules', maj: 'Maj', opt: 'Option' };
+          el.setAttribute('aria-label', libelles[s.role]);
+        }
+      }
+      el.style.gridRow = r + 1;
+      el.style.gridColumn = `span ${l}`;
+      zone.append(el);
+    });
+  });
+
+  /* ---------- Affichage ---------- */
+  const statut = document.getElementById('statut');
+  const boutonsNiveau = [...document.querySelectorAll('.niveaux button')];
+  const boutonVerr = document.getElementById('verr');
+  const LIBELLES_NIVEAUX = ['sans modificateur', 'Maj', 'verrouillage des majuscules', 'Option', 'Maj + Option', 'verrouillage des majuscules + Option'];
+
+  function rendre() {
+    const n = niveau();
+    const s = etat.mort;
+    zone.classList.toggle('attente', s !== null);
+    for (const [code, b] of boutons) {
+      const e = K[code][n];
+      const g = b.firstChild;
+      let v = vue(e);
+      let estCompose = false;
+      if (s !== null) {
+        const c = compose(e, s);
+        if (c !== null) { v = { t: c, petit: false }; estCompose = true; }
+      }
+      g.textContent = v.t;
+      g.classList.toggle('texte', v.petit);
+      b.classList.toggle('morte', !!v.morte && !estCompose);
+      b.classList.toggle('compose', estCompose);
+      b.classList.toggle('modifiee', s === null && estModifiee(code, n));
+      const nom = v.morte ? `touche morte, ${MORTES[mort(e)]}` : nomCaractere(estCompose ? v.t : sortie(e));
+      b.setAttribute('aria-label', `Touche ${LEGENDES[code]} : ${nom}`);
+    }
+    mods.maj.forEach(b => { b.classList.toggle('actif', maj()); b.setAttribute('aria-pressed', maj()); });
+    mods.opt.forEach(b => { b.classList.toggle('actif', opt()); b.setAttribute('aria-pressed', opt()); });
+    mods.verr.forEach(b => { b.classList.toggle('actif', verr()); b.setAttribute('aria-pressed', verr()); });
+    const idx = (maj() ? 1 : 0) + (opt() ? 2 : 0);
+    boutonsNiveau.forEach((b, i) => b.setAttribute('aria-pressed', i === idx));
+    boutonVerr.setAttribute('aria-pressed', verr());
+    if (s !== null) {
+      statut.textContent = `Touche morte «${FINE}${MORTES[s]}${FINE}» en attente${FINE}: choisissez le caractère à composer.`;
+      statut.classList.add('mort');
+    } else {
+      statut.textContent = `Niveau affiché${FINE}: ${LIBELLES_NIVEAUX[n]}`;
+      statut.classList.remove('mort');
+    }
+    rendreFiche();
+  }
+
+  /* ---------- Fiche ---------- */
+  const fGlyphe = document.getElementById('fiche-glyphe');
+  const fNom = document.getElementById('fiche-nom');
+  const fCode = document.getElementById('fiche-code');
+  const fNote = document.getElementById('fiche-note');
+  const fNiveaux = document.getElementById('fiche-niveaux');
+  const fTouche = document.getElementById('fiche-touche');
+  const echapper = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  function rendreFiche() {
+    const code = etat.fiche;
+    const n = niveau();
+    const e = K[code][n];
+    const d = mort(e);
+    fTouche.textContent = code === 49 ? 'Fiche de la barre d’espace' : `Fiche de la touche ${LEGENDES[code]}`;
+    fGlyphe.classList.remove('texte');
+    if (d !== null) {
+      fGlyphe.textContent = d === 6 ? 'xⁿ' : TERM[d];
+      fNom.textContent = `touche morte${FINE}: ${MORTES[d]}`;
+      const ex = EXEMPLES[d].map(c => compose(K[c][0], d)).filter(Boolean).join(' ');
+      fCode.textContent = `Tapez-la, puis un caractère${FINE}: ${ex}`;
+    } else {
+      const c = sortie(e);
+      if (c in ESPACES) {
+        fGlyphe.innerHTML = `<span><span aria-hidden="true">a</span><span class="espace-vue">${c}</span><span aria-hidden="true">b</span></span>`;
+      } else {
+        fGlyphe.textContent = c;
+      }
+      fNom.textContent = nomCaractere(c);
+      fCode.textContent = pointDeCode(c) + (c === '' ? ' · visible seulement sur les appareils Apple' : '');
+    }
+    if (estModifiee(code, n)) {
+      const a = (APPLE[n] || {})[code];
+      fNote.className = 'fiche-note';
+      fNote.textContent = a !== undefined
+        ? `Chez Apple, cette combinaison donne ${a in ESPACES ? 'une ' + ESPACES[a] : '«' + FINE + a + FINE + '»'}.`
+        : 'Cette combinaison diffère de la disposition d’Apple.';
+    } else {
+      fNote.className = 'fiche-note neutre';
+      fNote.textContent = d !== null ? '' : 'Identique à la disposition d’Apple.';
+    }
+    const v = verr();
+    const niveaux = v ? [2, 1, 5, 4] : [0, 1, 3, 4];
+    const libelles = v ? ['⇪', '⇧', '⇪ ⌥', '⇧ ⌥'] : ['seule', '⇧', '⌥', '⇧ ⌥'];
+    fNiveaux.innerHTML = niveaux.map((m, i) => {
+      const w = vue(K[code][m]);
+      const classes = [m === n ? 'courant' : '', estModifiee(code, m) ? 'diff' : ''].join(' ');
+      return `<div class="${classes}"><dt>${libelles[i]}</dt><dd class="${w.petit ? 'petit' : ''}">${echapper(w.t)}</dd></div>`;
+    }).join('');
+  }
+
+  /* ---------- Feuille d’essai ---------- */
+  const feuille = document.getElementById('feuille');
+  const feuilleTexte = document.getElementById('feuille-texte');
+  const boutonReveler = document.getElementById('reveler');
+  const cle = document.getElementById('cle');
+
+  function rendreFeuille() {
+    let h = '';
+    for (const c of etat.texte) {
+      if (c === ' ') h += '<span class="v v-fine"> </span>';
+      else if (c === ' ') h += '<span class="v v-ins"> </span>';
+      else if (c === ' ') h += '<span class="v v-esp"> </span>';
+      else h += echapper(c);
+    }
+    if (etat.mort !== null) h += `<span class="suspens">${etat.mort === 6 ? 'ˣ' : echapper(TERM[etat.mort])}</span>`;
+    h += '<span class="curseur"></span>';
+    feuilleTexte.innerHTML = h;
+    feuille.classList.toggle('vide', !etat.texte && etat.mort === null);
+  }
+
+  function inserer(t) {
+    if ([...etat.texte].length > 3000) return;
+    etat.texte += t;
+  }
+
+  function taper(code) {
+    const e = K[code][niveau()];
+    const d = mort(e);
+    if (etat.mort !== null) {
+      const c = compose(e, etat.mort);
+      if (c !== null) {
+        inserer(c);
+        etat.mort = null;
+      } else {
+        inserer(TERM[etat.mort] || '');
+        etat.mort = d;
+        if (d === null) inserer(sortie(e) || '');
+      }
+    } else if (d !== null) {
+      etat.mort = d;
+    } else {
+      inserer(sortie(e) || '');
+    }
+    etat.fiche = code;
+    rendre();
+    rendreFeuille();
+  }
+
+  function effacerDernier() {
+    if (etat.mort !== null) etat.mort = null;
+    else etat.texte = [...etat.texte].slice(0, -1).join('');
+    rendre();
+    rendreFeuille();
+  }
+
+  function enfoncer(el, duree) {
+    if (!el) return;
+    el.classList.add('enfonce');
+    if (duree) setTimeout(() => el.classList.remove('enfonce'), duree);
+  }
+
+  /* Clics sur le clavier visuel */
+  zone.addEventListener('click', ev => {
+    const b = ev.target.closest('.touche');
+    if (!b) return;
+    const souris = ev.detail > 0;
+    if (b.dataset.code !== undefined) {
+      enfoncer(b, 140);
+      taper(Number(b.dataset.code));
+    } else if (b.dataset.role) {
+      const r = b.dataset.role;
+      if (r === 'maj') etat.majUI = !etat.majUI;
+      else if (r === 'opt') etat.optUI = !etat.optUI;
+      else if (r === 'verr') etat.verrUI = !etat.verrUI;
+      else if (r === 'suppr') { enfoncer(b, 140); effacerDernier(); }
+      else if (r === 'entree') { enfoncer(zone.querySelector('.entree-haut'), 140); enfoncer(zone.querySelector('.entree-bas'), 140); inserer('\n'); rendreFeuille(); }
+      rendre();
+    }
+    if (souris) feuille.focus({ preventScroll: true });
+  });
+  zone.addEventListener('pointerover', ev => {
+    const b = ev.target.closest('button.touche[data-code]');
+    if (b && ev.pointerType === 'mouse') { etat.fiche = Number(b.dataset.code); rendreFiche(); }
+  });
+  zone.addEventListener('focusin', ev => {
+    const b = ev.target.closest('button.touche[data-code]');
+    if (b) { etat.fiche = Number(b.dataset.code); rendreFiche(); }
+  });
+
+  /* Sélecteur de niveau */
+  boutonsNiveau.forEach(b => b.addEventListener('click', () => {
+    const i = Number(b.dataset.niveau);
+    etat.majUI = i === 1 || i === 3;
+    etat.optUI = i === 2 || i === 3;
+    rendre();
+  }));
+  boutonVerr.addEventListener('click', () => { etat.verrUI = !etat.verrUI; rendre(); });
+
+  /* Clavier physique : correspondance par emplacement (codes W3C → codes de touche Mac).
+     Sur Mac, les touches ISO « @ # » et « < > » sont signalées à l’inverse des autres systèmes. */
+  const CODES = {
+    KeyA: 0, KeyS: 1, KeyD: 2, KeyF: 3, KeyH: 4, KeyG: 5, KeyZ: 6, KeyX: 7, KeyC: 8, KeyV: 9, KeyB: 11,
+    KeyQ: 12, KeyW: 13, KeyE: 14, KeyR: 15, KeyY: 16, KeyT: 17, Digit1: 18, Digit2: 19, Digit3: 20, Digit4: 21,
+    Digit6: 22, Digit5: 23, Equal: 24, Digit9: 25, Digit7: 26, Minus: 27, Digit8: 28, Digit0: 29, BracketRight: 30,
+    KeyO: 31, KeyU: 32, BracketLeft: 33, KeyI: 34, KeyP: 35, KeyL: 37, KeyJ: 38, Quote: 39, KeyK: 40,
+    Semicolon: 41, Backslash: 42, Comma: 43, Slash: 44, KeyN: 45, KeyM: 46, Period: 47, Space: 49,
+    IntlBackslash: estApple ? 10 : 50, Backquote: estApple ? 50 : 10
+  };
+
+  function lireModificateurs(ev) {
+    const m = !!ev.shiftKey;
+    const o = !!ev.altKey || (ev.getModifierState && ev.getModifierState('AltGraph'));
+    const v = !!(ev.getModifierState && ev.getModifierState('CapsLock'));
+    if (m !== etat.majP || o !== etat.optP || v !== etat.verrP) {
+      etat.majP = m; etat.optP = o; etat.verrP = v;
+      rendre();
+    }
+  }
+  document.addEventListener('keydown', lireModificateurs);
+  document.addEventListener('keyup', ev => {
+    lireModificateurs(ev);
+    const code = CODES[ev.code];
+    if (code !== undefined) boutons.get(code)?.classList.remove('enfonce');
+  });
+  window.addEventListener('blur', () => {
+    etat.majP = etat.optP = false;
+    boutons.forEach(b => b.classList.remove('enfonce'));
+    rendre();
+  });
+
+  feuille.addEventListener('keydown', ev => {
+    lireModificateurs(ev);
+    if (ev.metaKey || (ev.ctrlKey && !ev.altKey)) return;
+    const code = CODES[ev.code];
+    if (code !== undefined) {
+      ev.preventDefault();
+      if (!ev.repeat || code !== 49) enfoncer(boutons.get(code));
+      taper(code);
+    } else if (ev.key === 'Backspace') {
+      ev.preventDefault();
+      effacerDernier();
+    } else if (ev.key === 'Enter') {
+      ev.preventDefault();
+      inserer('\n');
+      rendreFeuille();
+    } else if (ev.key === 'Escape') {
+      etat.mort = null;
+      rendre();
+      rendreFeuille();
+    }
+  });
+  feuille.addEventListener('click', () => feuille.focus({ preventScroll: true }));
+
+  document.getElementById('effacer').addEventListener('click', () => {
+    etat.texte = ''; etat.mort = null;
+    rendre(); rendreFeuille();
+  });
+  boutonReveler.addEventListener('click', () => {
+    const actif = boutonReveler.getAttribute('aria-pressed') !== 'true';
+    boutonReveler.setAttribute('aria-pressed', actif);
+    feuille.classList.toggle('reveler', actif);
+    cle.hidden = !actif;
+  });
+  const boutonCopier = document.getElementById('copier');
+  boutonCopier.addEventListener('click', async () => {
+    const libelle = 'Copier le texte';
+    let ok = false;
+    try { await navigator.clipboard.writeText(etat.texte); ok = true; }
+    catch (_) {
+      const t = document.createElement('textarea');
+      t.value = etat.texte; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.append(t); t.select();
+      try { ok = document.execCommand('copy'); } catch (_) { ok = false; }
+      t.remove();
+    }
+    boutonCopier.textContent = ok ? `Copié${FINE}!` : 'Copie impossible';
+    setTimeout(() => { boutonCopier.textContent = libelle; }, 1600);
+  });
+
+  /* ---------- Bulles de l’épreuve ---------- */
+  const bulle = document.getElementById('bulle');
+  let signeActif = null;
+  function montrerBulle(el) {
+    signeActif?.classList.remove('actif');
+    signeActif = el;
+    el.classList.add('actif');
+    const touches = el.dataset.touches.split(/( puis |, )/).map(seg =>
+      seg === ' puis ' || seg === ', ' ? seg : seg.split('+').map(t => `<kbd>${echapper(t)}</kbd>`).join(' ')
+    ).join('');
+    bulle.innerHTML = `<strong>${echapper(el.dataset.nom)}</strong><br>${touches}`;
+    const r = el.getBoundingClientRect();
+    bulle.classList.add('visible');
+    const lb = bulle.offsetWidth, hb = bulle.offsetHeight;
+    const x = Math.min(Math.max(r.left + r.width / 2 - lb / 2, 8), innerWidth - lb - 8);
+    let y = r.top - hb - 10;
+    if (y < 64) y = r.bottom + 10;
+    bulle.style.left = x + 'px';
+    bulle.style.top = y + 'px';
+  }
+  function cacherBulle() {
+    signeActif?.classList.remove('actif');
+    signeActif = null;
+    bulle.classList.remove('visible');
+  }
+  document.querySelectorAll('.signe').forEach(el => {
+    el.addEventListener('mouseenter', () => montrerBulle(el));
+    el.addEventListener('mouseleave', cacherBulle);
+    el.addEventListener('focus', () => montrerBulle(el));
+    el.addEventListener('blur', cacherBulle);
+    el.addEventListener('click', () => montrerBulle(el));
+  });
+  addEventListener('scroll', () => { if (signeActif && document.activeElement !== signeActif) cacherBulle(); }, { passive: true });
+
+  /* ---------- Thème ---------- */
+  const racine = document.documentElement;
+  document.getElementById('theme').addEventListener('click', () => {
+    const sombre = racine.dataset.theme ? racine.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    racine.dataset.theme = sombre ? 'light' : 'dark';
+    try { localStorage.setItem('theme', racine.dataset.theme); } catch (_) {}
+  });
+
+  rendre();
+  rendreFeuille();
+})();
+</script>
+</body>
+</html>
